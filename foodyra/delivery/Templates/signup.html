@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'styles.css' %}">
+</head>
+<body class="signup-bg">
+
+<div class="signup-overlay">
+    <div class="signup-card">
+
+        <h2>🍔 Create Account</h2>
+        <p class="subtitle">Join us & order your favorite food</p>
+
+        <form method="post">
+            {% csrf_token %}
+
+            <input type="text" placeholder="Username" required>
+            <br><br>
+            <input type="password" placeholder="Password" required>
+            <input type="email" placeholder="Email" required>
+            <input type="text" placeholder="Mobile Number" required>
+            <textarea placeholder="Delivery Address"></textarea>
+
+            <button>SIGN UP</button>
+        </form>
+
+        <p class="login-text">
+            Already have an account?
+            <a href="{% url 'open_signin' %}">Sign in</a>
+        </p>
+
+    </div>
+</div>
+
+</body>
+
+</html>
