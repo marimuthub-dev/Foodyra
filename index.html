@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foodyra 🍔</title>
+<!-- Static version of foodyra/delivery/Templates/index.html for GitHub Pages. Design and styles are taken from the Django template and foodyra/delivery/static/styles.css, with Django template tags removed. -->
+<style>
+body.home { margin: 0; padding: 0; font-family: Arial, sans-serif; background-image: url("foodyra/delivery/static/images/home_bg.png"); background-size: cover; background-position: center; background-repeat: no-repeat; height: 100vh; display: flex; justify-content: center; align-items: center; position: relative; }
+body.home::before { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, 0.35); z-index: 0; }
+.home .container { position: relative; z-index: 1; text-align: center; color: white; }
+.home h1 { font-size: 60px; letter-spacing: 2px; margin-bottom: 40px; text-shadow: 2px 2px 10px black; }
+.home .buttons { display: flex; justify-content: center; gap: 25px; }
+.home .btn { text-decoration: none; padding: 15px 40px; font-size: 20px; font-weight: bold; border-radius: 30px; color: white; transition: 0.3s ease; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4); }
+.home .signup { background: #ff6b35; }
+.home .signin { background: #2ec4b6; }
+.home .btn:hover { transform: scale(1.08); opacity: 0.9; }
+.home .note { margin-top: 25px; font-size: 14px; text-shadow: 1px 1px 5px black; }
+</style>
+</head>
+<body class="home">
+<div class="container">
+<h1>WELCOME TO FOODYRA 🍔</h1>
+<div class="buttons">
+<a href="#" class="btn signup">Sign Up</a>
+<a href="#" class="btn signin">Sign In</a>
+</div>
+<p class="note">Sign up and sign in run in the Django app; this page is the static landing page.</p>
+</div>
+</body>
+</html>
